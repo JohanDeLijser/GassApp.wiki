@@ -107,3 +107,13 @@ De controller is voor het verwerken van de data zodat deze op de juiste manier g
 
 ### Onderbouwing
 Voor de webservice hebben we gekozen om het Symfony4 framework te gebruiken. Dit is voor ons beide een bekend framework. Zeker Symfony4 is een fijn en efficiënt framework om te gebruiken omdat je nu zelf kiest welke modules je wilt gebruiken en welke niet. MVC is een van de meest gekozen design patterns, zeker voor webapplicaties. Het bewijst dan ook dat dit een van de beste design patterns is voor het schrijven van OO code. Mede hierom hebben wij voor dit design pattern gekozen, omdat wij hier beide veel mee gewerkt hebben en het bewijst een efficiënt design pattern te zijn.
+# 5. Installeren en gebruiken GassApp
+Op het moment is het installeren van de app alleen mogelijk door een telefoon met de computer te verbinden en de app naar de mobiele telefoon toe te bouwen. Het doel is uiteraard om de app uit te brengen in de Google play store zodat iedereen de app zou kunnen downloaden en installeren. Om een android app te kunnen installeren heb je een APK nodig. Deze kan gebouwd worden met behulp van Gradle. Dit kun je makkelijk doen in Android studio. Anders dan in de Apple appstore hoeft de app niet geverifieerd te worden en kost het geen geld om de app uit te brengen.
+# 6. Highlights en Lowlights
+Sommige taken gingen goed en sommige taken gingen wat minder. We beginnen met de highlights.
+
+## Highlights
+De webservice was iets wat we al hadden gedaan in onze vorige opleidingen of op onswerk. De keuze maken hoe we dit wilde doen was dus simpel. We hebben voor Symfony4 gekozen omdat we hier beide ervaring mee hebben. Dit is dus een van de dingen die goed ging.
+
+## Lowlights
+Het ontwikkelen voor Android was voor ons beide iets wat nieuw was. Dit was uiteraard de bedoeling maar hierdoor liepen we af en toe tegen kleine problemen aan waarbij we niet wisten hoe we bepaalde dingen moesten doen. Dit zorgde af en toe voor een beetje frustratie maar door genoeg onderzoek te doen op het internet kwamen we er wel weer uit.
