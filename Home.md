@@ -116,5 +116,7 @@ Sommige taken gingen goed en sommige taken gingen wat minder. We beginnen met de
 ## Highlights
 De webservice was iets wat we al hadden gedaan in onze vorige opleidingen of op onswerk. De keuze maken hoe we dit wilde doen was dus simpel. We hebben voor Symfony4 gekozen omdat we hier beide ervaring mee hebben. Dit is dus een van de dingen die goed ging.
 
+Voor onze eerste Android app zijn wij ook erg tevreden over hoe we mvvm hebben toepassen in de applicatie.
+
 ## Lowlights
-Het ontwikkelen voor Android was voor ons beide iets wat nieuw was. Dit was uiteraard de bedoeling maar hierdoor liepen we af en toe tegen kleine problemen aan waarbij we niet wisten hoe we bepaalde dingen moesten doen. Dit zorgde af en toe voor een beetje frustratie maar door genoeg onderzoek te doen op het internet kwamen we er wel weer uit.
+Het ontwikkelen voor Android was voor ons beide iets wat nieuw was. Dit was uiteraard de bedoeling maar hierdoor liepen we af en toe tegen kleine problemen aan waarbij we niet wisten hoe we bepaalde dingen moesten doen. Dit zorgde af en toe voor een beetje frustratie maar door genoeg onderzoek te doen op het internet kwamen we er wel weer uit. Ook zijn we tijdens het process opnieuw begonnen omdat we niet tevreden waren hoe we mvvm gingen toepassen
