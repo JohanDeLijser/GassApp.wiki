@@ -42,6 +42,15 @@ Om de app te kunnen gebruiken heeft de gebruiker een account nodig. Dit account 
 ### Beveiligings token
 Zodra een gebruiker inlogt krijgt deze een beveiligings token toegewezen. Dit token wordt verwijderd zodra de gebruiker uitlogt. Alle functionaliteiten die gebruik maken van de API, dat houd dus in alle functionaliteiten die data van en naar de webservice halen, hebben als authenticatie de beveiligings token nodig. Zodra dit token niet correct is of zodra er geen token bestaat, is het niet mogelijk om data van en naar de webservice te halen. Het is dus onmogelijk om vanuit de app zonder geldig token, en zonder geldig account, data aan te passen of op te halen.
 
+### Image beveiliging
+In de api is het alleen mogelijk om fotos op te halen door middel van de token die je krijgt tijdens het inlog process. Als je token niet overeenkomt met de eigenaar van de foto dan zul je de foto ook niet te zien krijgen.
+
+### Server structuur beveiliging
+Om ervoor te zorgen dat data die wordt opgeslagen veilig blijft is er gekozen voor een aangepaste server structuur.
+![https://github.com/JohanDeLijser/GassApp/blob/develop/Diagrams/server-structuur.png](https://github.com/JohanDeLijser/GassApp/blob/develop/Diagrams/server-structuur.png)
+Met deze server structuur is het onmogelijk om tot andere ports toegang te krijgen als 80 en 443 tenzij je op de vpn zit dan heb je toegang tot het private network waar de servers in draaien.
+
+
 ## 2. Prestatie-efficiëntie (Performance efficiency)
 Het is zeer belangrijk dat de prestaties van de app optimaal zijn. Dit omdat wij als doel stellen dat de gebruiker zodra hij/zij getankt heeft, de app gebruikt om de gegevens te registreren. Dit betekent dat de app snel en responsive moet zijn zodat de gebruiker makkelijk de gegevens kan registreren.
 
