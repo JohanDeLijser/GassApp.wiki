@@ -9,12 +9,12 @@ Source Api: [https://github.com/jeroenfrenken/gass-api](https://github.com/jeroe
 Documentation Api: [https://api.gassapp.nl/documentation.php](https://api.gassapp.nl/documentation.php)
 
 ## Inleiding
-### Doel van de app
-### Technische keuzes en onderbouwing
-### Duurzaamheidscriteria: Keuzes en onderbouwing
-### Design patterns: Keuzes en onderbouwing
-### Installeren van de app
-### Highlights en lowlights
+### 1. Doel van de app
+### 2. Technische keuzes en onderbouwing
+### 3. Duurzaamheidscriteria: Keuzes en onderbouwing
+### 4. Design patterns: Keuzes en onderbouwing
+### 5. Installeren van de app
+### 6. Highlights en lowlights
 
 # 1. Doel van de app
 In de wereld van vandaag houden veel mensen zich bezig met de opwarming van de aarde. Een van de grotere factoren wat bijdraagt aan het opwarmen van de aarde is het produceren van CO2 uitstoot. Met deze app willen wij ons richten op het huis/tuin en keuken verkeer.
