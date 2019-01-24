@@ -13,7 +13,8 @@ Documentation Api: [https://api.gassapp.nl/documentation.php](https://api.gassap
 ### Technische keuzes en onderbouwing
 ### Duurzaamheidscriteria: Keuzes en onderbouwing
 ### Design patterns: Keuzes en onderbouwing
-
+### Installeren van de app
+### Highlights en lowlights
 
 # 1. Doel van de app
 In de wereld van vandaag houden veel mensen zich bezig met de opwarming van de aarde. Een van de grotere factoren wat bijdraagt aan het opwarmen van de aarde is het produceren van CO2 uitstoot. Met deze app willen wij ons richten op het huis/tuin en keuken verkeer.
