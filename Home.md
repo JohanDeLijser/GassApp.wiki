@@ -50,6 +50,9 @@ Om ervoor te zorgen dat data die wordt opgeslagen veilig blijft is er gekozen vo
 ![https://github.com/JohanDeLijser/GassApp/blob/develop/Diagrams/server-structuur.png](https://github.com/JohanDeLijser/GassApp/blob/develop/Diagrams/server-structuur.png)
 Met deze server structuur is het onmogelijk om tot andere ports toegang te krijgen als 80 en 443 tenzij je op de vpn zit dan heb je toegang tot het private network waar de servers in draaien.
 
+### Fingerprint scanner
+Voor extra veiligheid hebben we de fingerprint scanner gebruikt waarmee het mogelijk is om in te loggen. Dit zorgt ook voor gebruiksvriendelijkheid in verband met het snel in kunnen loggen.
+
 
 ## 2. Prestatie-efficiëntie (Performance efficiency)
 Het is zeer belangrijk dat de prestaties van de app optimaal zijn. Dit omdat wij als doel stellen dat de gebruiker zodra hij/zij getankt heeft, de app gebruikt om de gegevens te registreren. Dit betekent dat de app snel en responsive moet zijn zodat de gebruiker makkelijk de gegevens kan registreren.
@@ -67,6 +70,9 @@ We hebben goed nagedacht over de plaatsing van de benodigde knoppen en bijbehore
 
 ### Logica in tonen van data
 We hebben nagedacht over de logica van het tonen van de ingevoerde en berekende data. Het moet in een volgorde zijn wat logisch is voor de gebruiker. Hierin hebben we de keuze gemaakt om bijvoorbeeld eerst de enkele tankbeurten te tonen, waarna je door middel van tabjes door kunt klikken om de maandelijkse en jaarlijkse data te kunnen zien. Hiernaast hebben we besloten, zoals hierboven bij prestaties beschreven, het toevoegen van tankbeurten makkelijk te maken door middel het aantal verplichte gegevens te limiteren to alleen de initieel benodigde data waarmee de gebruiker later de tankbeurt aan kan passen.
+
+### Gebruik van de fingerprint scanner
+We hebben ervoor gekozen om gebruik te maken van de fingerprint scanner voor het inloggen in de applicatie. Dit is goed voor de gebruiksvriendelijkheid voor mensen die een fingerprint scanner hebben omdat dit betekend dat ze heel snel in kunnen loggen zonder hun gegevens in te hoeven voeren.
 # 4. Design patterns: Keuzes en onderbouwing
 Voor zowel de Android App als de Webservice hebben we een design pattern, of te wel ontwerpprincipes gekozen dat aansloot op het doel van onze applicatie. Ontwerpprincipes zijn universele standaarden gezet voor het programmeren van OO code. Deze principes zijn bewezen de beste manier voor het ontwikkelen van OO code, hiermee is de code ook gelijk in een universele manier geschreven waardoor de code makkelijk te begrijpen is door andere programmeurs.
 
